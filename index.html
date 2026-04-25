@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Bike Parts Shop</title>
+</head>
+<body>
+    <h1>Bike Parts Store</h1>
+    {% for p in products %}
+        <div>
+            <h2>{{ p.name }}</h2>
+            <p>{{ p.desc }}</p>
+            <p>₹{{ p.price }}</p>
+        </div>
+    {% endfor %}
+</body>
+</html>
